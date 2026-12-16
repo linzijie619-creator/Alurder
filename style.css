@@ -3,10 +3,10 @@ table {
 }
 
 th, td {
-  width: 1000px;
-  height: 1000px;
+  width: 90px;
+  height: 60px;
   vertical-align: top;
-  padding: 500px;
+  padding: 5px;
 }
 
 input {
