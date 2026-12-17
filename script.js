@@ -1,4 +1,4 @@
-let now = new Date("2027-01-01");
+let now = new Date();
 let year = now.getFullYear();
 let month = now.getMonth();
 
