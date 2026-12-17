@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+body {
+  background-color: #165B33;
+  color: #F8F4E3;
+  font-size: 18px;
+  font-family: "Dancing Script", serif;;
+}
+
+h2 {
+  font-size: 28px;
+  color: #FFD700;
+  
+}
+
+button {
+  font-size: 16px;
+  background-color: #BB2528;
+  color: #FFFFFF;
+  border: 2px solid #D4AF37;
+  border-radius: 6px;
+  padding: 6px 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  height: 85vh;
+  table-layout: fixed;
+  border: 2px solid #D4AF37;
+}
+
+th {
+  height: 40px;
+  font-size: 20px;
+  background-color: #BB2528;
+  color: #FFFFFF;
+}
+
+td {
+  font-size: 18px;
+  background-color: #F8F4E3;
+  color: #165B33;
+}
+
+th, td {
+  vertical-align: top;
+  padding: 5px;
+  border: 1px solid #D4AF37;
+}
+
+input {
+  width: 90%;
+  font-size: 16px;
+  background-color: #FFFFFF;
+  color: #165B33;
+  border: 1px solid #BB2528;
+  border-radius: 4px;
+  padding: 3px;
+}
